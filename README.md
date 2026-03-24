@@ -1,4 +1,5 @@
 #PROJJECT OVERVIEW
+
 This project focuses on analyzing HR data to understand employee attrition trends and workforce patterns.
 The objective is to clean raw data, perform analysis, and create an interactive dashboard to support data-driven HR decisions
 
